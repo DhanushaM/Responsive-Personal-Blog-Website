@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌐 My Professional Blog</h1>
+    <p class="subtitle">Sharing insights in Tech, Education, and Lifestyle</p>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search posts...">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Tech">Tech</option>
+        <option value="Education">Education</option>
+        <option value="Lifestyle">Lifestyle</option>
+      </select>
+      <button id="toggleForm">+ Add Post</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="postFormSection" class="hidden">
+      <h2>Add New Post</h2>
+      <form id="postForm">
+        <input type="text" id="title" placeholder="Post Title" required>
+        <textarea id="content" placeholder="Post Content" required></textarea>
+        <select id="category" required>
+          <option value="Tech">Tech</option>
+          <option value="Education">Education</option>
+          <option value="Lifestyle">Lifestyle</option>
+        </select>
+        <button type="submit">Publish</button>
+      </form>
+    </section>
+
+    <section id="postsContainer"></section>
+  </main>
+
+  <footer>
+    <p>© 2025 My Professional Blog | Built with HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
